@@ -12,7 +12,6 @@ library it relies on. No toolboxes, no external files, no internet access.
 ```
 matlab/
 ├── run_experiments.m   regenerates Table 1 and Figures 1–4
-├── lib/                dual quaternion library (18 functions)
 └── README.md
 ```
 
@@ -85,4 +84,4 @@ If you use this code, please cite the paper:
 }
 ```
 
-> AI生成
+
